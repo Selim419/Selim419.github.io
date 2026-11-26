@@ -33,6 +33,9 @@ export const SCENE_MUSIC = {
   kaynak:    null,
 };
 const VOL = 0.85;
+// dosyadan açılınca (flash bellek, internetsiz sürüm): YouTube file:// sayfada çalmaz (hata 153),
+// Web Audio da yerel dosyayı susturur → mp3 doğrudan <audio> ile çalınır
+const FILE_MODE = location.protocol === 'file:';
 
 /* ── YouTube IFrame API ── */
 let ytReady = null;
@@ -90,15 +93,16 @@ class YTSource {
 }
 
 class FileSource {
-  constructor(ctx, master, url, at, loop) {
+  constructor(ctx, master, url, at, loop, onFail) {
     const el = this.el = new Audio(); el.loop = loop; el.preservesPitch = false; el.webkitPreservesPitch = false;
-    this.g = ctx.createGain(); this.g.gain.value = 0;
-    ctx.createMediaElementSource(el).connect(this.g).connect(master);
+    if (ctx) { this.g = ctx.createGain(); this.g.gain.value = 0; ctx.createMediaElementSource(el).connect(this.g).connect(master); }
+    else { el.volume = 0; if (onFail) el.addEventListener('error', onFail, { once: true }); }
     el.addEventListener('loadedmetadata', () => { try { if (at) el.currentTime = Math.min(at, Math.max(0, el.duration - 5)); } catch (e) {} el.play().catch(() => {}); }, { once: true });
     el.src = url; this.v = 0; this.target = VOL;
   }
   tick(dt) {
-    this.v += (this.target - this.v) * Math.min(1, dt * 2.2); this.g.gain.value = this.v;
+    this.v += (this.target - this.v) * Math.min(1, dt * 2.2);
+    if (this.g) this.g.gain.value = this.v; else this.el.volume = Math.max(0, Math.min(1, this.v)) * (Sound.master ?? 1);
     if (this.dead && this.v < 0.01) { this.el.pause(); this.el.removeAttribute('src'); this.gone = true; }
   }
   rate(r) { try { this.el.playbackRate = Math.max(0.0625, r); } catch (e) {} } // perde de düşer (pikap etkisi)
@@ -117,7 +121,7 @@ export class Sound {
     const ctx = this.ctx = new (window.AudioContext || window.webkitAudioContext)();
     this.master = ctx.createGain(); this.master.gain.value = 1; this.master.connect(ctx.destination);
     this.makeCrackle();
-    loadYT().catch(() => {});
+    if (!FILE_MODE) loadYT().catch(() => {});
     this.last = performance.now();
     setInterval(() => this.update(), 50);
     if (this.want) this.play(this.want);
@@ -157,6 +161,10 @@ export class Sound {
     const token = this.token = {};
     if (!w) { this.onStatus(''); return; }
     const title = SONGS.find(s => s.file === w.file)?.t || 'Bir Eylül Akşamı';
+    if (FILE_MODE) {
+      this.cur = new FileSource(null, null, `muzik/${w.file}.mp3`, w.at, !w.turntable, () => { if (token === this.token) this.onStatus(`muzik/${w.file}.mp3 yok · internetli kısayolla müzikli açılır`, true); });
+      this.onStatus(`♪ ${title}`); if (!this.on) this.cur.target = 0; return;
+    }
     const url = await (Sound.local[w.file] ||= fetch(`muzik/${w.file}.mp3`).then(r => r.ok ? r.blob() : null).then(b => b && URL.createObjectURL(b)).catch(() => null));
     if (token !== this.token) return; // bu arada sahne değişti
     if (url) { this.cur = new FileSource(this.ctx, this.master, url, w.at, !w.turntable); this.onStatus(`♪ ${title}`); }
@@ -184,7 +192,7 @@ export class Sound {
   }
 
   toggle() {
-    this.on = !this.on;
+    this.on = !this.on; Sound.master = this.on ? 1 : 0;
     if (this.master) this.master.gain.setTargetAtTime(this.on ? 1 : 0, this.ctx.currentTime, 0.1);
     if (this.cur) this.cur.target = this.on ? VOL : 0;
     return this.on;
