@@ -1,0 +1,43 @@
+// İçerik verisi — kaynaklar: tr/en Wikipedia "Erkin Koray", tr Wikipedia "Erkin Koray diskografisi",
+// en Wikipedia "Anatolian rock". Kesin olmayan bilgiler `kesin:false` ile işaretli.
+
+export const SONGS = [
+  { t: "Anma Arkadaş", file: "anma-arkadas", y: "1967", f: "45'lik · Erkin Koray Dörtlüsü", kind: "Beat / erken rock",
+    note: "B yüzü “Anadolu'da Sevdim”. İngilizce Wikipedia bunu ilk single'ı sayar; Türkçe kaynaklar 1962'de kaydedilen “Bir Eylül Akşamı”nı ilk 45'lik olarak verir.", kesin: false },
+  { t: "Sana Bir Şeyler Olmuş", file: "sana-bir-seyler-olmus", y: "1969", f: "45'lik · Yeraltı Dörtlüsü", kind: "Psikedelik beat",
+    note: "1970'te Radyo İstanbul'da çalındı. 1986'daki Gaddar albümünde taverna tarzında yeniden kaydedildi.", kesin: true },
+  { t: "Hor Görme Garibi", file: "hor-gorme-garibi", y: "1972", f: "45'lik · Ter grubu", kind: "Hard rock",
+    note: "Ter grubunun kaydettiği tek plak (B yüzü “Züleyha”). Grup kısa süre sonra dağıldı.", kesin: true },
+  { t: "Mesafeler", file: "mesafeler", y: "1973", f: "45'lik · B yüzü “Silinmeyen Hatıralar”", kind: "Psikedelik rock",
+    note: "Mayıs 1971'de Cannes'da John Lennon'a çaldığı şarkı. Lennon Avrupa'da kalmasını önerdi, o geri döndü.", kesin: true },
+  { t: "Fesuphanallah", file: "fesuphanallah", y: "1974", f: "45'lik · B yüzü “Komşu Kızı”", kind: "Arabesk-rock",
+    note: "Kapakta yüzü boyalı. Besteci tartışmalı: sonradan şarkının Romeo Lahoud'un 1970 tarihli “Weily Weily”sine dayandığı iddia edildi.", kesin: false },
+  { t: "Şaşkın", file: "saskin", y: "1974", f: "45'lik · B yüzü “Eyvah”", kind: "Dabke ritmi + rock",
+    note: "Levanten “Ala Ain Moulayiteen” ezgisine ve dabke dans ritmine dayanır. 1986'da Gaddar'da yeniden kaydedildi.", kesin: true },
+  { t: "Krallar", file: "krallar", y: "1974", f: "45'lik · B yüzü “Dost Acı Söyler”", kind: "Ağır, metale yakın rock",
+    note: "Plak kapağında kendi çizimi kullanıldı.", kesin: true },
+  { t: "Estarabim", file: "estarabim", y: "1975", f: "45'lik · B yüzü “Sevince”", kind: "Arabesk-rock",
+    note: "Yurt dışında yaşadığı dönemde çıktı. Şarkının hikâyesine dair güvenilir bir kaynak bulunamadı.", kesin: false },
+  { t: "Arap Saçı", file: "arap-saci", y: "1976", f: "45'lik · B yüzü “Tımbıllı”", kind: "Psikedelik / uzun enstrümantal pasajlar",
+    note: "1975–84 arası yurt dışı yıllarında yayımlandı. Yazılış hikâyesi kaynaklarda yok.", kesin: false },
+  { t: "Cemalim", file: "cemalim", y: "?", f: "Türkü yorumu", kind: "Türkü + elektro bağlama",
+    note: "Halk müziği repertuvarından bir türkü, Erkin Koray yorumu. Okuduğumuz kaynaklarda ilk çıkış yılı ve formatı net değil.", kesin: false },
+  { t: "Çöpçüler", file: "copculer", y: "1985", f: "Ceylan albümü", kind: "80'ler rock",
+    note: "1985–90 döneminin en bilinen eseri. Ceylan'da davul dışındaki tüm enstrümanları kendisi çaldı.", kesin: true },
+];
+
+export const ALBUMS = [
+  { img: "tr-erkin-koray-album-1973.jpg", t: "Erkin Koray", y: "1973", n: "İlk uzunçalar. Türkçe diskografi sayfası bu albümü “Mesafeler” adıyla listeler.", p: 0 },
+  { img: "en-elektronik-turkuler.jpg", t: "Elektronik Türküler", y: "1974", n: "Türküler elektrik gitar ve elektro sazla. Yıl kaynaklara göre değişiyor: İngilizce Wikipedia 1974, Türkçe Wikipedia 1975 başı diyor.", p: 1 },
+  { img: "tr-erkin-koray-album-1976.jpg", t: "Erkin Koray 2", y: "1976", n: "1975–84 arasında çoğunlukla Hollanda, Almanya ve Kanada'da yaşadığı yıllarda çıktı.", p: 2 },
+  { img: "tr-erkin-koray-tutkusu-album.jpg", t: "Erkin Koray Tutkusu", y: "1977", n: "70'lerdeki son stüdyo albümü.", p: 3 },
+  { img: "tr-benden-sana-album.jpg", t: "Benden Sana", y: "1982", n: "1980 darbesinden sonraki ilk albüm (Kotaş).", p: 4 },
+  { img: "tr-erkin-koray-i-lla-ki.jpg", t: "İllâ ki", y: "1983", n: "Benden Sana'dan bir yıl sonra geldi.", p: 5 },
+  { t: "Ceylan", y: "1985", n: "Davul dışındaki tüm enstrümanlar onun. “Çöpçüler” bu albümde.", p: 0 },
+  { img: "tr-erkin-koray-gaddar.jpg", t: "Gaddar", y: "1986", n: "Eski şarkılarının taverna tarzı yeniden kayıtları (Şaşkın, Sana Bir Şeyler Olmuş).", p: 1 },
+  { t: "Çukulatam Benim", y: "1987", n: "Tek bir synthesizer ve düşük bütçeyle kaydedildi.", p: 2 },
+  { img: "tr-erkin-koray-hay-yam-yam.jpg", t: "Hay Yam Yam", y: "1989", n: "“Hayat Katarı”nın klibi Kemal Sunal'ın bir filminde kullanıldı.", p: 3 },
+  { img: "tr-erkin-koray-tamam-artik.jpg", t: "Tamam Artık", y: "1990", n: "Ardından plak şirketlerine küstüğü altı yıl geldi.", p: 4 },
+  { img: "tr-erkin-koray-gun-ola-harman-ola.jpg", t: "Gün Ola Harman Ola", y: "1996", n: "1990–96 arasında yeni stüdyo albümü yok; bu albümle döndü.", p: 5 },
+  { img: "tr-devlerin-nefesi-album-kapagi.jpg", t: "Devlerin Nefesi", y: "1999", n: "Son stüdyo albümü.", p: 0 },
+];

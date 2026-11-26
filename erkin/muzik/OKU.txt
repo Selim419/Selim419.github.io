@@ -1,0 +1,18 @@
+Şarkıları bu klasöre mp3 olarak koy. Dosya adları birebir böyle olmalı:
+
+  cemalim.mp3                açılış + kapanış (kapanışta 60. saniyeden başlar, plakla birlikte yavaşlayıp durur)
+  bir-eylul-aksami.mp3       02 Kimdir
+  anma-arkadas.mp3           03 Başlangıç
+  hor-gorme-garibi.mp3       04 Mücadele
+  saskin.mp3                 05 Anadolu Rock
+  estarabim.mp3              07 Albümler
+  fesuphanallah.mp3          08 Etki
+  mesafeler.mp3              09 Son yıllar
+
+06 Şarkılar slaytında listeden seçilen şarkı çalar, bunlar da lazım:
+  sana-bir-seyler-olmus.mp3  krallar.mp3  arap-saci.mp3  copculer.mp3
+  (anma-arkadas, hor-gorme-garibi, mesafeler, fesuphanallah, saskin, estarabim, cemalim yukarıdakilerle ortak)
+
+Eksik dosya sorun değil: o sahne sessiz geçer, sol altta "bulunamadı" yazar.
+Başlangıç saniyesini değiştirmek için: js/audio.js → SCENE_MUSIC içindeki "at" değeri.
+Ses aç/kapa: M tuşu veya sağ alttaki ♪ butonu. Ses ilk tuş/tıklamadan sonra başlar (tarayıcı kuralı).

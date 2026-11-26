@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Erkin Koray — Bir Ses Belgeseli</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Fraunces:ital,opsz,wght@0,9..144,300..800;1,9..144,300..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body>
+<div id="frame">
+  <canvas id="gl"></canvas>
+  <div id="stage">
+
+    <!-- 01 AÇILIŞ -->
+    <section class="slide s-intro" data-shot="intro">
+      <div class="kicker" data-a="wipe">Bir dijital müzik belgeseli <span class="sep"></span> 1941 — 2023</div>
+      <h1 class="mega" data-a="letters" style="--d:.35s">ERKİN</h1>
+      <h1 class="mega outline" data-a="letters" style="--d:.6s">KORAY</h1>
+      <p class="lede" data-a="words" style="--d:1.5s">Batı rock'ını Anadolu ezgisiyle ilk buluşturanlardan biri. Herkesin “Erkin Baba”sı.</p>
+      <div class="hint" data-a="rise" style="--d:2.6s"><span class="key-hint"><kbd>→</kbd> <kbd>Boşluk</kbd> ilerle <span class="sep"></span> <kbd>F</kbd> tam ekran <span class="sep"></span> <kbd>M</kbd> ses</span><span class="touch-hint">Ekranın sağına dokun: ileri · soluna dokun: geri · kaydırmak da olur</span></div>
+    </section>
+
+    <!-- 02 KİMDİR -->
+    <section class="slide s-kim" data-shot="kimdir">
+      <div class="bigyear" data-a="blur">1941</div>
+      <div class="col">
+        <div class="chap" data-a="wipe"><b>02</b> Kimdir?</div>
+        <h2 data-a="mask" style="--d:.2s">Piyanolu bir evde<br><em>doğdu.</em></h2>
+        <dl class="facts">
+          <div data-a="rise" style="--d:.6s"><dt>Doğum</dt><dd>24 Haziran 1941 · Kadıköy, İstanbul</dd></div>
+          <div data-a="rise" style="--d:.72s"><dt>Tam adı</dt><dd>Mustafa Erkin Koray</dd></div>
+          <div data-a="rise" style="--d:.84s"><dt>Annesi</dt><dd>Vecihe Koray, piyano öğretmeni. Şerif Yüzbaşıoğlu gibi müzisyenler onun öğrencisiydi.</dd></div>
+          <div data-a="rise" style="--d:.96s"><dt>İlk ses</dt><dd>Önce annesinden piyano öğrendi, sonra gitara geçti.</dd></div>
+          <div data-a="rise" style="--d:1.08s"><dt>Okul</dt><dd>İstanbul Alman Lisesi, ardından Vefa Lisesi</dd></div>
+        </dl>
+        <p class="caveat" data-a="rise" style="--d:1.4s">Babası ve çocukluğunun ayrıntıları kaynaklarda yer almıyor. Burada yalnızca doğrulanabilen bilgiler var.</p>
+      </div>
+    </section>
+
+    <!-- 03 BAŞLANGIÇ -->
+    <section class="slide s-bas" data-shot="baslangic">
+      <div class="col">
+        <div class="chap" data-a="wipe"><b>03</b> Müzik hayatının başlangıcı</div>
+        <h2 data-a="mask" style="--d:.15s">Ortada sahne yoktu.<br><em>Kendisi kurdu.</em></h2>
+        <ol class="tl">
+          <li data-a="slide" style="--d:.5s"><span>1957</span><p>Alman Lisesi'nde <b>“Erkin Koray ve Ritimcileri”</b>. Dönemin rock'n'roll şarkılarını elektro gitarla çalıyorlar.</p></li>
+          <li data-a="slide" style="--d:.62s"><span>1962</span><p>İlk 45'lik kaydı: <b>“Bir Eylül Akşamı / It's So Long”</b>. Plak ancak 1966'da çıkabildi. Türkçe ilk rock'n'roll şarkılarından sayılıyor.</p></li>
+          <li data-a="slide" style="--d:.74s"><span>1963–65</span><p>Askerlik: Ankara'da Hava Kuvvetleri Caz Orkestrası'nda solist ve gitarist.</p></li>
+          <li data-a="slide" style="--d:.86s"><span>1965</span><p>Hamburg: Alman grubu The Hiccups ile iki buçuk ay çaldı. Döndüğünde saçlarını uzatmaya başladı.</p></li>
+          <li data-a="slide" style="--d:.98s"><span>1967</span><p><b>“Anma Arkadaş”</b> ve <b>“Kızları da Alın Askere”</b>. Kariyerinde kırılma noktası.</p></li>
+          <li data-a="slide" style="--d:1.1s"><span>1968</span><p>Hürriyet Altın Mikrofon'da dördüncü oldu. Yarışmadaki “Meçhul / Çiçek Dağı” plağı yaklaşık <b class="count" data-to="800000">800.000</b> sattı.</p></li>
+        </ol>
+      </div>
+      <button class="pluck" data-a="rise" style="--d:1.6s">Tellere vur ♪</button>
+    </section>
+
+    <!-- 04 MÜCADELE -->
+    <section class="slide s-muc" data-shot="mucadele">
+      <figure class="photo red" data-a="blur" style="--d:.3s"><img src="gorsel/en-foto.jpg" alt="Erkin Koray, 1970'ler"><figcaption>1970'ler · Fotoğraf: Wikipedia (adil kullanım)</figcaption></figure>
+      <div class="col">
+        <div class="chap red" data-a="wipe"><b>04</b> Mücadele ve zorluklar</div>
+        <h2 class="huge" data-a="letters" style="--d:.1s">Bedeli ağırdı.</h2>
+        <ul class="stamps">
+          <li data-a="stamp" style="--d:.7s"><i>01</i><b>TRT'nin dışında</b><p>Uzun saçı, alışılmadık sözleri ve sesi yüzünden devlet kanalı onu listeledi. Özel kanallar çıkana dek eserlerinin çoğu yayın onayı almadı.</p></li>
+          <li data-a="stamp" style="--d:.9s"><i>02</i><b>“Marjinal” damgası</b><p>Uzun saç, elektro gitar, yüksek sesle rock. Dönemin toplumu için alışılmışın çok dışındaydı.</p></li>
+          <li data-a="stamp" style="--d:1.1s"><i>03</i><b>Korsan ve telif</b><p>Telif hakkı en çok çiğnenen sanatçılardan biriydi. Kazanamadığı gelir yeni projelerine kaynak bulmasını zorlaştırdı.</p></li>
+          <li data-a="stamp" style="--d:1.3s"><i>04</i><b>Kırılan gruplar</b><p>Yeraltı Dörtlüsü, Süper Grup, Ter… Ter tek bir plak kaydedip dağıldı.</p></li>
+          <li data-a="stamp" style="--d:1.5s"><i>05</i><b>Sessiz yıllar</b><p>1985–90 aile sorunlarıyla verimsiz geçti. 90'ların başında plak şirketlerine küstü; 1990–96 arasında yeni stüdyo albümü yok.</p></li>
+        </ul>
+        <p class="caveat" data-a="rise" style="--d:1.9s">Kaynaklarda ayrıntısı bulunmayan kişisel olaylar bu sunuma alınmadı.</p>
+      </div>
+    </section>
+
+    <!-- 05 ANADOLU ROCK -->
+    <section class="slide s-ana" data-shot="anadolu">
+      <div class="chap center" data-a="wipe"><b>05</b> Anadolu Rock</div>
+      <h2 class="center-title" data-a="letters" style="--d:.15s">BATI <span class="x">×</span> ANADOLU</h2>
+      <div class="side left" data-a="slide-l" style="--d:.7s">
+        <h3>Batı'dan</h3>
+        <ul><li>Elektro gitar, distorsiyon, rock davulu</li><li>Ocak 1970, Kent Sineması: Yeraltı Dörtlüsü ile Cream, Jethro Tull ve Pink Floyd yorumları</li><li>Psikedelik ve hard rock sound</li></ul>
+      </div>
+      <div class="side right" data-a="slide-r" style="--d:.85s">
+        <h3>Anadolu'dan</h3>
+        <ul><li>Türküler: “Cemalim”, “Köprüden Geçti Gelin”</li><li>Sanat şarkıları: “Nihansın Dideden”, “Kıskanırım”</li><li>Levanten dabke ritmi: “Şaşkın”</li></ul>
+      </div>
+      <div class="fusion" data-a="rise" style="--d:1.3s">
+        <b>= Elektro bağlama</b>
+        <p>60'ların sonunda Orhan Gencebay ile birlikte, sazı kulüplerde ve rock içinde duyulur kılan elektro bağlamayı geliştirdiler.</p>
+      </div>
+      <div class="aside" data-a="rise" style="--d:1.7s"><span>1971 · Cannes</span> John Lennon'a “Mesafeler”i çaldı. Lennon Avrupa'da kalmasını önerdi; Erkin Koray geri döndü.</div>
+    </section>
+
+    <!-- 06 ŞARKILAR -->
+    <section class="slide s-sar" data-shot="sarkilar">
+      <div class="chap" data-a="wipe"><b>06</b> Unutulmaz şarkılar</div>
+      <ul class="songlist" id="songlist"></ul>
+      <div class="songcard" id="songcard">
+        <div class="sc-year" id="sc-year"></div>
+        <h2 id="sc-title"></h2>
+        <div class="sc-meta" id="sc-meta"></div>
+        <p id="sc-note"></p>
+        <span class="badge" id="sc-badge"></span>
+      </div>
+      <div class="keyhint"><kbd>↑</kbd><kbd>↓</kbd> şarkı seç</div>
+    </section>
+
+    <!-- 07 ALBÜMLER -->
+    <section class="slide s-alb" data-shot="albumler">
+      <div class="chap" data-a="wipe"><b>07</b> Albümler · 1973–1999</div>
+      <div class="albinfo">
+        <div class="alb-year" id="alb-year"></div>
+        <div><h2 id="alb-title"></h2><p id="alb-note"></p></div>
+      </div>
+      <div class="albticks" id="albticks"></div>
+      <p class="caveat cover-note">Kapaklar: Wikipedia (adil kullanım). Ceylan ve Çukulatam Benim kapakları bulunamadı; bu ikisi yorum tasarım.</p>
+      <div class="keyhint"><kbd>↑</kbd><kbd>↓</kbd> albüm seç</div>
+    </section>
+
+    <!-- 08 ETKİ -->
+    <section class="slide s-etk" data-shot="etki">
+      <div class="nodes" id="nodes"></div>
+      <div class="chap center" data-a="wipe"><b>08</b> Türk müziğine etkisi</div>
+      <div class="core">
+        <h2 data-a="mask" style="--d:.2s">Sesi başkalarında <em>yaşadı.</em></h2>
+        <p data-a="words" style="--d:.7s">Anadolu rock'ın en bilinen isimleri arasında sayılır. Record Collector onu İstanbul müzik sahnesinin “son derece etkili bir figürü” olarak anar.</p>
+      </div>
+      <div class="legend" data-a="rise" style="--d:1.2s">
+        <span class="lg a">Dönemin yol arkadaşları</span><span class="lg b">Geleneği sürdüren yeni kuşak</span><span class="lg c">Yurt dışı keşfi</span>
+        <em>Çizgiler aynı geleneği paylaşmayı gösterir; doğrudan etki iddiası değildir.</em>
+      </div>
+      <div class="awards" data-a="rise" style="--d:1.4s"><b>2007</b> Altın Kelebek Onur Ödülü <span class="sep"></span> <b>2008</b> Kral TV Jüri Özel Ödülü</div>
+    </section>
+
+    <!-- 09 SON YILLAR -->
+    <section class="slide s-son" data-shot="son">
+      <figure class="photo amber tilt" data-a="blur" style="--d:.3s"><img src="gorsel/tr-foto-1.jpg" alt="Erkin Koray, ileri yaşlarında"><figcaption>İleri yaşlarında · Fotoğraf: Wikipedia (adil kullanım)</figcaption></figure>
+      <div class="col">
+        <div class="chap" data-a="wipe"><b>09</b> Son yılları ve vefatı</div>
+        <h2 data-a="mask" style="--d:.15s">Dışlanan ses,<br><em>alkışlanan ses.</em></h2>
+        <ol class="tl soft">
+          <li data-a="slide" style="--d:.6s"><span>30.07.2007</span><p>Harbiye Açıkhava'da 50. sanat yılı konseri.</p></li>
+          <li data-a="slide" style="--d:.72s"><span>2007–08</span><p>Altın Kelebek Onur Ödülü, Kral TV Jüri Özel Ödülü. TRT'nin bir zamanlar listelediği sanatçı artık onurlandırılıyordu.</p></li>
+          <li data-a="slide" style="--d:.84s"><span>Son yıllar</span><p>Uzun süre Kanada'da, Toronto'da yaşadı.</p></li>
+        </ol>
+        <div class="death" data-a="blur" style="--d:1.3s">
+          <div class="date">7 Ağustos 2023</div>
+          <p>Toronto'da bir hastanede, akciğer rahatsızlığı ve yaşa bağlı sorunlar nedeniyle, 82 yaşında hayatını kaybetti. Kanada'da toprağa verildi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 KAPANIŞ -->
+    <section class="slide s-kap" data-shot="kapanis">
+      <blockquote>
+        <span data-a="words" style="--d:4.8s">Bir müzik sustu,</span>
+        <em data-a="words" style="--d:6.4s">ama sesi hiç kaybolmadı.</em>
+      </blockquote>
+      <div class="sign" data-a="rise" style="--d:8.6s">Erkin Koray <span class="sep"></span> 24.06.1941 — 07.08.2023</div>
+    </section>
+
+    <!-- 11 KAYNAKÇA -->
+    <section class="slide s-kay" data-shot="kaynak">
+      <div class="col">
+        <div class="chap" data-a="wipe"><b>11</b> Kaynakça ve görsel notu</div>
+        <h2 data-a="mask" style="--d:.1s">Kaynaklar</h2>
+        <ol class="refs" data-a="rise" style="--d:.4s">
+          <li>“Erkin Koray”, <i>Vikipedi</i>. tr.wikipedia.org/wiki/Erkin_Koray (erişim 27.11.2026)</li>
+          <li>“Erkin Koray”, <i>Wikipedia</i>. en.wikipedia.org/wiki/Erkin_Koray (erişim 27.11.2026)</li>
+          <li>“Erkin Koray diskografisi”, <i>Vikipedi</i>. 45'lik ve albüm yılları. Madde kaynaksız işaretli, dikkatle kullanıldı.</li>
+          <li>“Anatolian rock”, <i>Wikipedia</i>. Tür tanımı, dönemin isimleri, Record Collector alıntısı.</li>
+        </ol>
+        <h3 data-a="rise" style="--d:.6s">Çelişen ve belirsiz bilgiler</h3>
+        <ul class="refs small" data-a="rise" style="--d:.7s">
+          <li><b>Elektronik Türküler:</b> İngilizce Wikipedia 1974, Türkçe Wikipedia 1975 başı diyor.</li>
+          <li><b>İlk single:</b> Türkçe kaynaklar 1962 kaydı / 1966 baskısı “Bir Eylül Akşamı” diyor, İngilizce Wikipedia 1967 “Anma Arkadaş”.</li>
+          <li><b>Fesuphanallah:</b> Besteci tartışmalı (Romeo Lahoud, “Weily Weily”, 1970 iddiası).</li>
+          <li><b>Cemalim, Estarabim, Arap Saçı:</b> Yazılış hikâyeleri ve Cemalim'in ilk çıkış yılı doğrulanamadı.</li>
+        </ul>
+        <h3 data-a="rise" style="--d:.8s">Görseller ve lisanslar</h3>
+        <p class="refs small" data-a="rise" style="--d:.9s">Fotoğraflar ve albüm kapakları Türkçe ve İngilizce Wikipedia'dan alındı (Erkin Koray maddeleri ve albüm dosya sayfaları). Hepsi telifli ve Wikipedia'da “adil kullanım” gerekçesiyle yer alıyor; burada yalnızca eğitim amaçlı kullanıldı. Wikimedia Commons'ta özgür lisanslı Erkin Koray fotoğrafı yok. Ceylan ve Çukulatam Benim kapakları bulunamadığı için bu ikisi kodla üretilmiş yorum tasarımdır. Plak, gitar ve bağlama Three.js ile modellendi. Three.js: MIT · Yazı tipleri: SIL OFL.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="grain"></div>
+  <div id="vignette"></div>
+  <div id="shutter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div id="leak"></div>
+</div>
+
+<div id="hud">
+  <div id="progress"><i id="bar"></i></div>
+  <div id="count"><b id="cur">01</b> / <span id="tot">11</span></div>
+  <div id="title-mini">Erkin Koray</div>
+  <div id="snd-status"></div>
+  <div id="ctrl">
+    <button id="prev" aria-label="Önceki">←</button>
+    <button id="next" aria-label="Sonraki">→</button>
+    <button id="snd" aria-label="Ses (M)">♪</button>
+    <button id="fs" aria-label="Tam ekran">⤢</button>
+  </div>
+</div>
+
+<div id="loader"><div class="disc"></div><span>Plak hazırlanıyor…</span></div>
+<div id="rotate"><p>Daha iyi deneyim için cihazı yatay çevir.</p><button id="rotate-ok">Yine de devam</button></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
